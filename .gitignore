@@ -1,0 +1,45 @@
+# --- Python / RAG runtime artifacts ------------------------------------------
+# The RAG virtualenv is machine-specific; recreate it from rag/requirements.txt.
+rag/.venv/
+
+# Byte-compiled Python
+__pycache__/
+*.pyc
+
+# SQLite write-ahead-log / shared-memory sidecars (runtime only).
+# rag/rag.db itself IS tracked — it is the committed knowledge base.
+*.db-wal
+*.db-shm
+
+# --- macOS --------------------------------------------------------------------
+.DS_Store
+
+# --- Claude Code --------------------------------------------------------------
+# Machine-local hook activation + permission overrides. The hook SCRIPTS in
+# .claude/hooks/ ARE tracked; this file just toggles them on for one machine.
+.claude/settings.local.json
+.claude/.lint-queue
+
+.vscode/
+
+# --- R / golem package -------------------------------------------------------
+# renv library (platform-specific, rebuilt from lockfile)
+renv/library/
+renv/staging/
+renv/sandbox/
+renv/cellar/
+
+# Build artifacts
+*.Rcheck/
+*.tar.gz
+inst/doc/
+
+# Runtime logs
+logs/
+*.log
+
+# R session artifacts
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user

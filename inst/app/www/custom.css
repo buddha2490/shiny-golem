@@ -1,0 +1,28 @@
+/* Custom styles for the ADaM Data Analyst golem app */
+
+/* Constrain the chat height and keep it scrollable */
+.chat-container {
+  max-height: 400px;
+}
+
+/* Subtle shadow on cards */
+.card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Tighten DT table padding */
+.dataTable td,
+.dataTable th {
+  padding: 4px 8px !important;
+  font-size: 0.82rem;
+}
+
+/* Results header styling */
+#results_card .card-body:empty::after {
+  content: "Run an analysis in the chat above to see results here.";
+  color: #95a5a6;
+  font-style: italic;
+  display: block;
+  text-align: center;
+  padding: 2rem 0;
+}

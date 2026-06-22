@@ -1,0 +1,34 @@
+Package: shinygolem
+Title: ADaM Data Analyst - A Golem Demo App
+Version: 0.0.0.9000
+Authors@R:
+    person("Brian", "Carter", role = c("aut", "cre"),
+           email = "brian@example.com")
+Description: A demonstration golem Shiny application that provides an
+    LLM-powered chat interface for analyzing pharmaverse ADaM clinical
+    datasets. Users select a dataset, view it in a table, ask analysis
+    questions in natural language, and see results rendered below.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    config (>= 0.3.2),
+    golem (>= 0.4.1),
+    shiny (>= 1.8.0),
+    bslib (>= 0.6.0),
+    DT,
+    shinychat,
+    ellmer,
+    pharmaverseadam,
+    dplyr,
+    htmltools,
+    magrittr,
+    promises,
+    tibble,
+    tidyselect
+Suggests:
+    testthat (>= 3.0.0),
+    shinytest2
+Config/testthat/edition: 3
